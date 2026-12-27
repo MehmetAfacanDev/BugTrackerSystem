@@ -89,16 +89,6 @@ Bağlanan herkes `user-{id}` grubuna, geliştirici ve admin ayrıca `staff` grub
 
 Gereken: Docker Desktop.
 
-### İlk kurulum (yalnızca bir kez)
-
-Veritabanı migration dosyaları üretilmelidir:
-
-```bash
-docker compose run --rm migration
-```
-
-`BugTracker.Api/Data/Migrations` klasörü oluşur. **Bu klasörü Git'e ekleyin**; teslimden sonra bu adım gerekmez.
-
 ### Başlatma
 
 ```bash
