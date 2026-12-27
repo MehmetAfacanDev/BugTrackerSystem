@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f5f7; color: #1f2933; }
+.sayfa { max-width: 960px; margin: 0 auto; padding: 16px; }
+.dar { max-width: 380px; margin-top: 10vh; }
+h1 { font-size: 1.3rem; }
+.kutu { background: #fff; border: 1px solid #dde1e6; border-radius: 8px; padding: 16px; margin: 12px 0; }
+.satir { display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin: 8px 0; }
+.satir.sol { justify-content: flex-start; }
+.satir.orta { justify-content: center; }
+form { display: flex; flex-direction: column; gap: 10px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; margin-bottom: 8px; }
+input, select, textarea, button { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid #c4cad1; }
+button { background: #2457c5; color: #fff; border-color: #2457c5; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button.ikincil { background: #fff; color: #2457c5; }
+button.baglanti { background: none; border: none; color: #2457c5; padding: 0; text-align: left; }
+.hata { background: #fdecec; color: #a61b1b; padding: 10px; border-radius: 6px; }
+.tablo { overflow-x: auto; background: #fff; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e6e9ed; }
+.etiket { padding: 2px 8px; border-radius: 10px; font-size: .85rem; background: #e6e9ed; }
+.etiket.High { background: #ffe8cc; }
+.etiket.Critical { background: #ffd6d6; color: #8a1010; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; }
+dt { color: #66707a; }
+dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.akis { list-style: none; padding: 0; }
+.akis li { padding: 8px 10px; border-left: 3px solid #c4cad1; margin-bottom: 8px; overflow-wrap: anywhere; }
+.akis li.TestFeedback { border-left-color: #d9822b; }
+.akis li.Comment { border-left-color: #2457c5; }
